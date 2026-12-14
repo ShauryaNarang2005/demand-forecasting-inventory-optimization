@@ -1,0 +1,331 @@
+forecast_date,product_id,product_name,category_name,department_name,last_sale_date,avg_daily_demand,historical_30d_demand,forecast_demand,forecast_30d_total,demand_change_pct,demand_trend,forecast_method
+2017-10-03,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-04,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-05,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,35,1082,-2.16,Stable,Holt-Winters
+2017-10-06,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,35,1082,-2.16,Stable,Holt-Winters
+2017-10-07,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,39,1082,-2.16,Stable,Holt-Winters
+2017-10-08,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-09,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-10,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-11,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-12,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,35,1082,-2.16,Stable,Holt-Winters
+2017-10-13,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,35,1082,-2.16,Stable,Holt-Winters
+2017-10-14,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,39,1082,-2.16,Stable,Holt-Winters
+2017-10-15,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-16,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-17,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-18,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-19,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,35,1082,-2.16,Stable,Holt-Winters
+2017-10-20,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,35,1082,-2.16,Stable,Holt-Winters
+2017-10-21,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,39,1082,-2.16,Stable,Holt-Winters
+2017-10-22,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-23,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-24,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-25,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-26,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,35,1082,-2.16,Stable,Holt-Winters
+2017-10-27,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,35,1082,-2.16,Stable,Holt-Winters
+2017-10-28,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,39,1082,-2.16,Stable,Holt-Winters
+2017-10-29,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-30,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-31,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-11-01,191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,2017-10-02,36.46,1106,36,1082,-2.16,Stable,Holt-Winters
+2017-10-03,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,70,2170,6.31,Stable,Holt-Winters
+2017-10-04,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-05,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-06,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-07,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-08,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-09,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,74,2170,6.31,Stable,Holt-Winters
+2017-10-10,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,70,2170,6.31,Stable,Holt-Winters
+2017-10-11,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-12,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-13,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-14,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-15,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-16,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,74,2170,6.31,Stable,Holt-Winters
+2017-10-17,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,70,2170,6.31,Stable,Holt-Winters
+2017-10-18,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-19,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-20,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-21,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-22,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-23,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,74,2170,6.31,Stable,Holt-Winters
+2017-10-24,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,70,2170,6.31,Stable,Holt-Winters
+2017-10-25,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-26,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-27,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-28,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-29,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,72,2170,6.31,Stable,Holt-Winters
+2017-10-30,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,74,2170,6.31,Stable,Holt-Winters
+2017-10-31,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,70,2170,6.31,Stable,Holt-Winters
+2017-11-01,365,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,2017-10-02,73.26,2041,73,2170,6.31,Stable,Holt-Winters
+2017-10-03,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-04,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-05,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-06,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,22,681,5.64,Stable,Holt-Winters
+2017-10-07,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-08,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-09,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-10,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-11,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-12,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-13,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,22,681,5.64,Stable,Holt-Winters
+2017-10-14,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-15,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-16,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-17,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-18,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-19,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-20,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,22,681,5.64,Stable,Holt-Winters
+2017-10-21,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-22,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-23,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-24,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-25,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-26,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-27,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,22,681,5.64,Stable,Holt-Winters
+2017-10-28,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-29,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-30,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-31,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-11-01,403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,2017-10-02,22.11,645,23,681,5.64,Stable,Holt-Winters
+2017-10-03,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-04,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,64,1876,-0.59,Stable,Holt-Winters
+2017-10-05,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-06,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,65,1876,-0.59,Stable,Holt-Winters
+2017-10-07,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,60,1876,-0.59,Stable,Holt-Winters
+2017-10-08,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-09,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,60,1876,-0.59,Stable,Holt-Winters
+2017-10-10,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-11,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,64,1876,-0.59,Stable,Holt-Winters
+2017-10-12,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-13,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,65,1876,-0.59,Stable,Holt-Winters
+2017-10-14,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,60,1876,-0.59,Stable,Holt-Winters
+2017-10-15,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-16,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,60,1876,-0.59,Stable,Holt-Winters
+2017-10-17,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-18,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,64,1876,-0.59,Stable,Holt-Winters
+2017-10-19,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-20,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,65,1876,-0.59,Stable,Holt-Winters
+2017-10-21,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,60,1876,-0.59,Stable,Holt-Winters
+2017-10-22,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-23,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,60,1876,-0.59,Stable,Holt-Winters
+2017-10-24,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-25,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,64,1876,-0.59,Stable,Holt-Winters
+2017-10-26,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-27,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,65,1876,-0.59,Stable,Holt-Winters
+2017-10-28,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,60,1876,-0.59,Stable,Holt-Winters
+2017-10-29,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-10-30,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,60,1876,-0.59,Stable,Holt-Winters
+2017-10-31,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,63,1876,-0.59,Stable,Holt-Winters
+2017-11-01,502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,2017-10-02,62.58,1887,64,1876,-0.59,Stable,Holt-Winters
+2017-10-03,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-04,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-05,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-06,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,32,931,-0.55,Stable,Holt-Winters
+2017-10-07,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-08,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,32,931,-0.55,Stable,Holt-Winters
+2017-10-09,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,30,931,-0.55,Stable,Holt-Winters
+2017-10-10,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-11,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-12,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-13,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,32,931,-0.55,Stable,Holt-Winters
+2017-10-14,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-15,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,32,931,-0.55,Stable,Holt-Winters
+2017-10-16,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,30,931,-0.55,Stable,Holt-Winters
+2017-10-17,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-18,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-19,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-20,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,32,931,-0.55,Stable,Holt-Winters
+2017-10-21,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-22,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,32,931,-0.55,Stable,Holt-Winters
+2017-10-23,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,30,931,-0.55,Stable,Holt-Winters
+2017-10-24,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-25,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-26,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-27,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,32,931,-0.55,Stable,Holt-Winters
+2017-10-28,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-10-29,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,32,931,-0.55,Stable,Holt-Winters
+2017-10-30,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,30,931,-0.55,Stable,Holt-Winters
+2017-10-31,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-11-01,627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,2017-10-02,31.55,936,31,931,-0.55,Stable,Holt-Winters
+2017-09-30,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,1,75,121.62,Increasing,Holt-Winters
+2017-10-01,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-02,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,1,75,121.62,Increasing,Holt-Winters
+2017-10-03,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-04,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-05,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-06,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-07,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-08,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-09,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-10,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-11,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-12,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,4,75,121.62,Increasing,Holt-Winters
+2017-10-13,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-14,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-15,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-16,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-17,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-18,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-19,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,4,75,121.62,Increasing,Holt-Winters
+2017-10-20,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-21,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-22,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-23,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-24,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-25,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-26,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,4,75,121.62,Increasing,Holt-Winters
+2017-10-27,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-28,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,2,75,121.62,Increasing,Holt-Winters
+2017-10-29,768,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,2017-09-29,1.89,34,3,75,121.62,Increasing,Holt-Winters
+2017-10-03,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-04,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-05,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-06,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-07,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-08,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-09,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-10,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-11,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-12,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-13,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-14,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-15,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-16,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-17,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-18,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-19,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-20,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-21,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-22,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-23,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-24,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-25,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-26,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-27,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-28,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-29,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-30,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-31,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-11-01,957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,2017-10-02,13.65,412,14,418,1.44,Stable,Holt-Winters
+2017-10-03,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-04,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-05,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-06,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-07,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-08,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-09,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-10,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-11,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-12,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-13,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-14,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-15,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-16,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-17,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-18,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-19,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-20,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-21,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-22,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-23,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-24,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-25,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-26,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-27,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-28,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-10-29,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-30,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-31,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,18,523,-5.94,Stable,Holt-Winters
+2017-11-01,1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,2017-10-02,17.22,556,17,523,-5.94,Stable,Holt-Winters
+2017-10-03,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,57,1686,9.45,Stable,Holt-Winters
+2017-10-04,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-05,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,58,1686,9.45,Stable,Holt-Winters
+2017-10-06,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-07,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,56,1686,9.45,Stable,Holt-Winters
+2017-10-08,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,57,1686,9.45,Stable,Holt-Winters
+2017-10-09,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-10,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,57,1686,9.45,Stable,Holt-Winters
+2017-10-11,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-12,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,58,1686,9.45,Stable,Holt-Winters
+2017-10-13,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-14,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,56,1686,9.45,Stable,Holt-Winters
+2017-10-15,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,57,1686,9.45,Stable,Holt-Winters
+2017-10-16,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-17,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,57,1686,9.45,Stable,Holt-Winters
+2017-10-18,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-19,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,58,1686,9.45,Stable,Holt-Winters
+2017-10-20,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-21,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,56,1686,9.45,Stable,Holt-Winters
+2017-10-22,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,57,1686,9.45,Stable,Holt-Winters
+2017-10-23,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-24,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,57,1686,9.45,Stable,Holt-Winters
+2017-10-25,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-26,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,58,1686,9.45,Stable,Holt-Winters
+2017-10-27,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-28,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,56,1686,9.45,Stable,Holt-Winters
+2017-10-29,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,56,1686,9.45,Stable,Holt-Winters
+2017-10-30,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-10-31,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,57,1686,9.45,Stable,Holt-Winters
+2017-11-01,1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,2017-10-02,57.46,1540,55,1686,9.45,Stable,Holt-Winters
+2017-09-30,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-01,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-02,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-03,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-04,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,2,107,166.96,Increasing,Holt-Winters
+2017-10-05,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,2,107,166.96,Increasing,Holt-Winters
+2017-10-06,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-07,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-08,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-09,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-10,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-11,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-12,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-13,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-14,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-15,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-16,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-17,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-18,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-19,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-20,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,5,107,166.96,Increasing,Holt-Winters
+2017-10-21,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-22,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-23,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-24,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,5,107,166.96,Increasing,Holt-Winters
+2017-10-25,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-26,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,3,107,166.96,Increasing,Holt-Winters
+2017-10-27,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,5,107,166.96,Increasing,Holt-Winters
+2017-10-28,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,5,107,166.96,Increasing,Holt-Winters
+2017-10-29,1059,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,2017-09-29,2.11,40,4,107,166.96,Increasing,Holt-Winters
+2017-10-03,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-04,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-05,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-06,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-07,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-08,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-09,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-10,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-11,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-12,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-13,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-14,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-15,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-16,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-17,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-18,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-19,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-20,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-21,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-22,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-23,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-24,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-25,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-26,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
+2017-10-27,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-28,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-29,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-30,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-10-31,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,16,464,-1.03,Stable,Holt-Winters
+2017-11-01,1073,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,2017-10-02,15.41,469,15,464,-1.03,Stable,Holt-Winters
